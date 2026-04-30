@@ -1,0 +1,82 @@
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            min-height: 100vh; padding: 40px 20px; color: #f8fafc;
+        }
+        .container { 
+            max-width: 900px; margin: 0 auto; 
+            background: rgba(255,255,255,0.95); border-radius: 25px; 
+            padding: 50px; box-shadow: 0 30px 80px rgba(0,0,0,0.3);
+            backdrop-filter: blur(10px);
+        }
+        h1 { 
+            text-align: center; font-size: 2.8em; margin-bottom: 10px; 
+            background: linear-gradient(135deg, #3b82f6, #ec4899); 
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .subtitulo { 
+            text-align: center; font-size: 1.3em; opacity: 0.9; margin-bottom: 40px;
+            color: #1e40af;
+        }
+
+        .etapa { 
+            background: white; margin-bottom: 25px; padding: 30px; 
+            border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 6px solid #3b82f6;
+        }
+        .etapa h2 { 
+            font-size: 1.6em; margin-bottom: 15px; color: #1e3a8a;
+            display: flex; align-items: center; gap: 12px;
+        }
+        .etapa code { 
+            background: #f8fafc; padding: 8px 12px; border-radius: 8px; 
+            font-family: 'Courier New', monospace; color: #1e40af;
+        }
+
+        table { 
+            width: 100%; border-collapse: collapse; margin: 20px 0; 
+            background: #f8fafc; border-radius: 12px; overflow: hidden;
+        }
+        th, td { padding: 15px; text-align: left; }
+        th { background: linear-gradient(135deg, #3b82f6, #1d4ed8); color: white; }
+        tr:nth-child(even) { background: rgba(59,130,246,0.05); }
+
+        .progresso { 
+            display: flex; justify-content: space-around; margin: 40px 0; 
+            text-align: center; flex-wrap: wrap; gap: 20px;
+        }
+        .passo { 
+            background: rgba(255,255,255,0.2); padding: 20px; 
+            border-radius: 15px; min-width: 120px; transition: 0.3s;
+        }
+        .passo:hover { transform: translateY(-5px); background: rgba(255,255,255,0.4); }
+        .passo.check { background: #10b981; color: white; }
+
+        .demo-toggle { 
+            text-align: center; margin: 30px 0; 
+            background: rgba(16,185,129,0.1); padding: 25px; border-radius: 15px;
+        }
+        .toggle-btn { 
+            padding: 12px 30px; font-size: 16px; border: none; 
+            background: #ef4444; color: white; border-radius: 25px; 
+            cursor: pointer; font-weight: bold; transition: 0.3s;
+        }
+        .toggle-btn:hover { background: #dc2626; transform: scale(1.05); }
+        .toggle-btn.ativa { background: #10b981; }
+        .toggle-btn.ativa:hover { background: #059669; }
+
+        .conclusao { 
+            background: linear-gradient(135deg, #10b981, #34d399); 
+            color: white; text-align: center; padding: 40px; 
+            border-radius: 20px; margin-top: 40px; font-size: 1.2em;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 30px 20px; margin: 20px; }
+            h1 { font-size: 2.2em; }
+            .progresso { flex-direction: column; }
+        }
+  

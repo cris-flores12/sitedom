@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎓 Resumo Aula - JavaScript + DOM</title>
+    <!-- Importa o CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Resumo Aula "JavaScript + DOM"</h1>
+        <p class="subtitulo">Do zero à interatividade em 6 etapas!</p>
+
+        <!-- ETAPA 1 -->
+        <div class="etapa">
+            <h2>🌐 1. JavaScript Básico</h2>
+            <p><strong>O QUE:</strong> Linguagem para web interativa</p>
+            <p><strong>PODE:</strong> Animações, formulários, APIs</p>
+        </div>
+
+        <!-- ETAPA 2 -->
+        <div class="etapa">
+            <h2>📦 2. Variáveis</h2>
+            <table>
+                <tr><th>Tipo</th><th>Muda?</th><th>Redeclarar?</th><th>Recomendado</th></tr>
+                <tr><td><code>var</code></td><td>✅</td><td>✅</td><td>❌</td></tr>
+                <tr><td><code>let</code></td><td>✅</td><td>❌</td><td>✅</td></tr>
+                <tr><td><code>const</code></td><td>❌</td><td>❌</td><td>✅</td></tr>
+            </table>
+            <p><strong>Regra:</strong> <code>const</code> sempre, <code>let</code> só se mudar</p>
+        </div>
+
+        <!-- ETAPA 3 -->
+        <div class="etapa">
+            <h2>📊 3. Tipos de Dados</h2>
+            <p><strong>Dinâmicos:</strong> JS "descobre" o tipo automaticamente</p>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin: 20px 0;">
+                <code>let nome = "Ana"     // string</code>
+                <code>let idade = 25     // number</code>
+                <code>let ativo = true   // boolean</code>
+                <code>let lista = [1,2]  // array</code>
+            </div>
+            <p><code>typeof nome // "string"</code></p>
+        </div>
+
+        <!-- ETAPA 4 -->
+        <div class="etapa">
+            <h2>🛎️ 4. Funções Básicas</h2>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px;">
+                <div><code>alert("Olá!")</code></div>
+                <div><code>prompt("Nome?")</code></div>
+                <div><code>console.log()</code></div>
+            </div>
+        </div>
+
+        <!-- ETAPA 5 -->
+        <div class="etapa">
+            <h2>🧠 5. DOM</h2>
+            <pre style="font-size: 14px;"><code>HTML → Árvore DOM
+BODY
+├── H1
+└── BUTTON
+
+JS: document.getElementById("id")</code></pre>
+            <p><strong>JS altera DOM, não HTML!</strong></p>
+        </div>
+
+        <!-- ETAPA 6: DEMO -->
+        <div class="etapa">
+            <h2>🎮 6. Peça Interativa</h2>
+            <div class="demo-toggle">
+                <div id="pecaDemo" class="pecaDemo bloqueada">🔒 Bloqueada</div>
+                <br>
+                <button id="toggleBtn" class="toggle-btn">Ativar</button>
+            </div>
+            <p style="font-size: 0.9em; opacity: 0.8;">
+                <code>getElementById() → let ativada → addEventListener() → classList</code>
+            </p>
+        </div>
+
+        <!-- PROGRESSO -->
+        <div class="progresso">
+            <div class="passo check">✅ Variáveis</div>
+            <div class="passo check">✅ Tipos</div>
+            <div class="passo check">✅ alert/prompt</div>
+            <div class="passo check">✅ DOM</div>
+            <div class="passo check">✅ Interatividade</div>
+        </div>
+
+        <div class="conclusao">
+            <h2>🚀 JS + DOM = Páginas Vivas!</h2>
+            <p><strong>Próxima aula:</strong> Condicionais (if/else) + Laços (for/while)</p>
+        </div>
+    </div>
+
+    <!-- Importa o JS externo -->
+    <script src="script.js"></script>
+</body>
+</html>
+
